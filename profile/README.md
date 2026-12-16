@@ -115,7 +115,7 @@ https://kassoulet.github.io/AngelDust_Phase2_by_Astroidea_and_Chrome/
 https://kassoulet.github.io/Contrast_by_Oxygene/
 
 **Crystal Dream 2** by **Triton**  
-https://kassoulet.github.io/CrystalDreams2_by_Triton/
+https://kassoulet.github.io/Crystal_Dream_2_by_Triton/
 
 **Dope** by **Complex**  
 https://kassoulet.github.io/Dope_by_Complex/web/
@@ -156,8 +156,14 @@ https://kassoulet.github.io/Super_Television_by_Orange/
 **TE-2RB** by **TPOLM**  
 https://kassoulet.github.io/te-2rb_by_tpolm/
 
+**Teddybear's Revenge** by **Eclipse**  
+https://kassoulet.github.io/Teddy_Bears_Revenge_by_Eclipse/
+
 **The Secret Life of Mr. Black** by **Orange**  
 https://kassoulet.github.io/The_Secret_Life_of_Mr._Black_by_Orange/
+
+**Time Zone +13:00** by **Euphrosyne**  
+https://kassoulet.github.io/Timezone-13-00_by_Eufrosyne/
 
 **Tour** by **Pulse**  
 https://kassoulet.github.io/Tour_by_Pulse/
