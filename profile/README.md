@@ -156,6 +156,9 @@ https://kassoulet.github.io/Progression_by_Necros/
 **Saint** by **Halcyon** & **Da Jormas**  
 https://kassoulet.github.io/saint_by_halcyon/
 
+**SQUARE** by **Pulse**  
+https://kassoulet.github.io/Square_by_Pulse/
+
 **STARS: Wonders of the world** by **Noooon**  
 https://kassoulet.github.io/stars_by_nooon/
 
